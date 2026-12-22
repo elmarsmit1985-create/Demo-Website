@@ -8,7 +8,6 @@ const openWa = text => window.open(wa(ILSE, text), '_blank', 'noopener');
 const priceLabel = p => p.prices ? Object.values(p.prices).map(rand).join(' to ') : rand(p.price);
 
 document.querySelectorAll('[data-m]').forEach(e => { e.src = MEDIA + e.dataset.m; });
-document.querySelectorAll('[data-wa]').forEach(b => b.onclick = () => openWa(b.dataset.wa));
 
 // Hero rebounder: 36 bungee cords between the frame and the mat
 $('#cords').innerHTML = Array.from({ length: 36 }, (_, i) => {
@@ -59,7 +58,7 @@ drawShop(null);
 $('#onlineList').innerHTML = PRODUCTS.filter(p => p.cat === 'online').map(card).join('');
 
 const GEAR = [['Round Rebounder', '2022/09/9.png'], ['Cup Holder', '2022/09/8.png'], ['Foldable Rebounder', '2023/04/7-copy.png'], ['Travel Bag', '2022/09/6.png']];
-$('#gear').innerHTML = GEAR.map(([n, i]) => `<li><img loading="lazy" src="${MEDIA + i}" alt="" width="500" height="500"><b>${n}</b><br><button type="button" data-gear="${n}" aria-label="Enquire about ${n}">Enquire</button></li>`).join('');
+$('#gear').innerHTML = GEAR.map(([n, i]) => `<li><img loading="lazy" src="${MEDIA + i}" alt="" width="500" height="500"><b>${n}</b><br><a target="_blank" rel="noopener" aria-label="Enquire about ${n}" href="${wa(ILSE, `Hi Ilse, please send me more information about the ${n}.`)}">Enquire</a></li>`).join('');
 
 function showProduct(p) {
   const d = $('#product');
@@ -107,7 +106,6 @@ document.addEventListener('click', e => {
     const d = t.dataset;
     if (d.p) showProduct(PRODUCTS.find(p => p.id === d.p));
     if (d.add) add(PRODUCTS.find(p => p.id === d.add));
-    if (d.gear) openWa(`Hi Ilse, please send me more information about the ${d.gear}.`);
     if ('cart' in d) { drawCart(); $('#cart').showModal(); }
     if ('close' in d) t.closest('dialog').close();
     if (d.q) { const [i, n] = d.q.split(',').map(Number); cart[i].qty += n; if (cart[i].qty < 1) cart.splice(i, 1); saveCart(); drawCart(); }

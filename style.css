@@ -105,7 +105,7 @@ video{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;margin:1.8
 .pink h3{margin-top:3.500rem}
 .gear{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:1.2rem;text-align:center}
 .gear img{width:100%;max-width:210px;margin:0 auto .8rem}
-.gear button{background:none;border:0;text-decoration:underline;text-underline-offset:.2em;min-height:44px;font-weight:600}
+.gear a{display:inline-block;padding:.5rem;background:none;border:0;text-decoration:underline;text-underline-offset:.2em;min-height:44px;font-weight:600}
 
 .marathon{display:grid;grid-template-columns:1.500fr 1fr 1fr;gap:1.800rem;align-items:center}
 .marathon .btn{margin-top:1.8rem}.marathon img{border-radius:8px;width:100%}
