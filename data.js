@@ -59,7 +59,7 @@ const STUDIOS = [
   { name: 'Nadine', place: 'Bartlett', area: ['East Rand'], phones: [['083 295 2684']], img: '2023/03/WhatsApp-Image-2023-03-06-at-13.46.05-367x367.png', maps: [['', P + '82+Ridge+Rd,+Bartlett,+Boksburg,+1459/']] },
   { name: 'Michelle', place: 'Boksburg West', area: ['East Rand'], phones: [['076 010 4333']], img: '2023/12/Mcihele-367x367.png', maps: [['', Q + '-26.1838135,28.2349664']] },
   { name: 'Nicole & Margaret', place: 'Witfield', area: ['East Rand'], phones: [['079 641 9131', 'Nicole'], ['083 309 0260', 'Margaret']], img: '2026/01/New-1-367x367.png', maps: [['', P + '3+Koen+St,+Witfield,+Boksburg,+1459/']] },
-  { name: 'Angelique & Mariska', place: 'Springs', area: ['East Rand'], phones: [['076 410 6951', 'Angelique'], ['084 866 9461', 'Mariska']], img: '2026/07/Untitled-design-2-367x367.png', maps: [['', 'https://maps.app.goo.gl/zvwVjVLwJea5qEDz6']] },
+  { name: 'Mariska', place: 'Springs', area: ['East Rand'], phones: [['084 866 9461']], img: '2023/02/WhatsApp-Image-2023-02-02-at-10.08.08-367x367.png', maps: [['', 'https://maps.app.goo.gl/zvwVjVLwJea5qEDz6']] },
   { name: 'Ashlee', place: 'Benoni AH', area: ['East Rand'], phones: [['060 942 5622']], img: '2026/09/2.png', maps: [['', 'https://maps.app.goo.gl/DmVgDTqHnph9jYJQ8']] },
   { name: 'Chantel', place: 'Harties', area: ['Further afield'], phones: [['082 449 8089']], img: '2026/12/2-367x367.png', maps: [['', 'https://maps.app.goo.gl/UNidwPxAjFVDUSB26']] },
 ];
