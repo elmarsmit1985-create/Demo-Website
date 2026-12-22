@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jump-Aholics SA | Rebounding classes, studios and gear</title>
+<meta name="description" content="Rebounding classes at more than 30 studios across South Africa, online workouts with Ilse Engelbrecht, and Jump-Aholics rebounders and apparel.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b1c36">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="demo"><b>Demo</b> Design preview for Jump-Aholics SA. Orders and enquiries open WhatsApp, and no payment is taken.</p>
+
+<header class="top">
+  <a class="brand" href="#home"><img src="assets/icon-192.png" alt="" width="48" height="48"><span>Jump-Aholics SA</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="#about">About</a><a href="#studios">Studios</a><a href="#online">Jump Online</a><a href="#shop">Shop</a><a href="#open">Open a studio</a><a href="#kids">Kiddies</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="cartbtn" type="button" data-cart><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.200zM9 8V6.500a3 3 0 0 1 6 0V8"/></svg><span>Cart</span><b id="count" hidden>0</b></button>
+  <a class="btn small" href="#studios">Book a class</a>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="powder" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-text">
+      <h1><span>Jump.</span> <span>Sweat.</span> <span>Smile.</span> <span>Repeat.</span></h1>
+      <p>Rebounding is a full-body workout on a mini-trampoline, gentle on your joints and hard to stop smiling through. Join a class at one of our 30+ studios, or jump at home.</p>
+      <div class="acts"><a class="btn" href="#studios">Find your studio</a><a class="btn ghost" href="#online">Jump online</a></div>
+    </div>
+    <button class="ring" id="ring" type="button" aria-label="Bounce the rebounder">
+      <svg viewBox="0 0 600 600" aria-hidden="true"><g id="cords"></g><circle class="frame" cx="300" cy="300" r="286"/></svg>
+      <img data-m="2025/02/Untitled-design-2.png" alt="Ilse Engelbrecht mid-jump above a Jump-Aholics rebounder" width="1000" height="1000">
+    </button>
+  </div>
+</section>
+
+<section class="light" id="about">
+  <div class="wrap about">
+    <div class="photo"><img loading="lazy" data-m="2025/02/WhatsApp-Image-2025-02-06-at-14.21.23_2d083c15.jpg" alt="Ilse standing next to an upright rebounder" width="2773" height="4160"></div>
+    <div>
+      <h2>Meet Ilse Engelbrecht</h2>
+      <p class="lead">Hi, I’m Ilse, founder of Jump-Aholics SA. I’m passionate about helping people discover a fun, effective and sustainable way to improve their health and fitness.</p>
+      <p>Originally from the beautiful town of Worcester in the Western Cape, I now call Boksburg home. With a strong background in personal training and nutrition, my fitness journey has always been driven by a love for helping others feel their best.</p>
+      <p>In 2021 I discovered the incredible benefits of rebounding fitness and became a certified rebounding instructor. What started as a personal passion quickly became a mission: to share this exciting form of exercise with people of all ages and fitness levels.</p>
+      <details><summary>More of Ilse’s story</summary>
+        <p>Before entering the world of rebounding, I proudly achieved 1st place in the Summer Bodies Fitness Competition, a testament to my dedication to health, fitness and balanced nutrition. Today I use that experience to inspire and support others on their own wellness journeys.</p>
+        <p>At Jump-Aholics SA, we believe fitness should be enjoyable, motivating and accessible. Whether your goal is to get fitter, lose weight, improve your health, or simply find a workout you genuinely enjoy, I’m here to help you every step, and every bounce, of the way.</p>
+      </details>
+    </div>
+  </div>
+  <div class="wrap what">
+    <div>
+      <h2>What is rebounding?</h2>
+      <p class="lead">Rebounding is a type of aerobic exercise performed while jumping on a mini-trampoline, called a rebounder.</p>
+      <p>It offers an incredible health boost for your whole system, supporting the body’s natural detox processes. It boosts circulation, sculpts a strong core and tones muscles, and it helps work the muscles in the legs.</p>
+      <p>It also increases your endurance and strengthens your bones. It is gaining popularity because it is gentle on the joints while letting you work your cardiovascular system without depleting the body.</p>
+      <a class="btn" href="#studios">Book a class</a>
+    </div>
+    <img loading="lazy" data-m="2025/02/Untitled-design-1.png" alt="Ilse jumping with one arm raised" width="1000" height="1000">
+  </div>
+</section>
+
+<section id="studios">
+  <div class="wrap">
+    <h2>Find your studio</h2>
+    <p class="lead">Every studio is run by its own certified Jump-Aholics trainer. Message them to book your first class.</p>
+    <div class="find">
+      <label class="search"><span>Search by area or name</span><input id="q" type="search" placeholder="Try Benoni or Pretoria" autocomplete="off"></label>
+      <div class="chips" id="areas" role="group" aria-label="Filter by region"></div>
+    </div>
+    <p id="found" class="mute" role="status"></p>
+    <ul class="studios" id="studioList"></ul>
+    <button class="btn ghost" id="more" type="button"></button>
+    <div class="appbar">
+      <img src="assets/icon-192.png" alt="" width="64" height="64">
+      <div><h3>Already jumping with us?</h3><p>See open slots, book and cancel classes in the Jump-Aholics booking app.</p></div>
+      <a class="btn ghost" href="https://elmarsmit1985-create.github.io/jump-aholics/" target="_blank" rel="noopener">Try the booking app</a>
+    </div>
+  </div>
+</section>
+
+<section id="online" class="deep">
+  <div class="wrap online">
+    <div>
+      <h2><span class="nb">Jump-Aholics</span> SA is going online</h2>
+      <p class="lead">Take Ilse’s classes home. Buy all eight workouts together, or start with one.</p>
+      <video controls playsinline preload="metadata" data-m="2025/02/WhatsApp-Video-2025-02-04-at-12.39.54_ececb32b.mp4#t=5" aria-label="Ilse introduces Jump Online"></video>
+      <p>Already have a membership? <a href="https://jumpaholics.systeme.io/members" target="_blank" rel="noopener">Log in to Jump at Home</a></p>
+    </div>
+    <div class="grid two" id="onlineList"></div>
+  </div>
+</section>
+
+<section id="shop">
+  <div class="wrap">
+    <h2>Jump shop</h2>
+    <div class="chips" id="cats" role="group" aria-label="Filter products"></div>
+    <div class="grid" id="shopList"></div>
+    <p class="note">Jump-Aholics does not offer delivery. Purchased items must be collected by the buyer, or shipped with a courier the buyer arranges at their own expense.</p>
+  </div>
+</section>
+
+<section id="open" class="pink">
+  <div class="wrap">
+    <div class="open">
+      <div>
+        <h2>Open a <span class="nb">Jump-Aholics</span> studio</h2>
+        <p class="lead">Ready to join the rebound revolution? With over 30 studios already bouncing strong and many more on the way, we’re the perfect partner for your new rebounding business.</p>
+        <button class="btn white" type="button" data-wa="Hi Ilse, I would like to find out about opening my own Jump-Aholics studio.">Enquire on WhatsApp</button>
+      </div>
+      <ul class="ticks">
+        <li>Get certified as a Jump-Aholics trainer and lead classes with confidence.</li>
+        <li>Get exclusive discounts on Jump-Aholics rebounders. You buy your own equipment, and we guide you on the best setup.</li>
+        <li>Boost your income with Jump-Aholics retail products.</li>
+        <li>Receive marketing materials to launch your studio and attract clients.</li>
+        <li>Use some of the founder’s existing workouts in your classes.</li>
+        <li>Enjoy ongoing support as a studio owner.</li>
+        <li>We refer potential clients in your area directly to your studio.</li>
+      </ul>
+    </div>
+    <h3>Equipment for your studio</h3>
+    <ul class="gear" id="gear"></ul>
+  </div>
+</section>
+
+<section id="marathon">
+  <div class="wrap marathon">
+    <div>
+      <h2>10 Day Weight Loss Marathon</h2>
+      <p class="lead">WhatsApp “FREE” and your name to get a free meal planner, valued at R1299, and more information on the upcoming marathon.</p>
+      <button class="btn" type="button" data-wa="FREE. My name is ">WhatsApp “FREE”</button>
+    </div>
+    <img loading="lazy" data-m="2022/03/WhatsApp-Image-2022-03-28-at-10.25.21-AM.jpeg" alt="10 Day Weight-Loss Marathon poster with a berry smoothie" width="923" height="1280">
+    <img loading="lazy" data-m="2022/03/WhatsApp-Image-2022-03-28-at-10.25.21-AM-1.jpeg" alt="Poster: for people who want to lose weight in a healthy way in 10 days. Have you tried plans that deprive you of foods you love, cost money without results, or leave you without guidance? This is not that." width="1014" height="1419">
+  </div>
+</section>
+
+<section id="kids" class="kids">
+  <div class="wrap kidsin">
+    <img loading="lazy" data-m="2024/01/WhatsApp-Image-2024-01-24-at-10.25.52_45ce8ab0.jpg" alt="Jump-Aholics SA Kids banner with a kangaroo mascot" width="641" height="1600">
+    <div>
+      <h2><span class="nb">Jump-Aholics</span> Kiddies Program</h2>
+      <p class="lead">Our trained coaches give youngsters the skills to become more confident when it comes to fitness. Weekly sessions are 30 minutes, to keep our jumpers’ attention.</p>
+      <h3>How rebounding helps kids</h3>
+      <ul class="tags"><li>Balance and coordination</li><li>Focus and concentration</li><li>Fine and gross motor skills</li><li>Mid-line crossing awareness</li><li>Spatial awareness</li><li>Social and environmental awareness</li><li>Confidence and self-esteem</li></ul>
+      <div class="lise"><img loading="lazy" data-m="2024/06/Untitled-design-3-367x367.png" alt="Lise" width="367" height="367">
+        <div><h3>Lise</h3><p>Jump-Aholics SA Kids</p><a href="tel:+27844711710">084 471 1710</a></div>
+        <a class="btn dark" href="https://wa.me/27844711710?text=Hi%20Lise%2C%20I%20would%20like%20to%20find%20out%20about%20the%20Jump-Aholics%20Kiddies%20Program." target="_blank" rel="noopener">WhatsApp Lise</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="action">
+  <div class="wrap action">
+    <h2><span class="nb">Jump-Aholics</span> in action</h2>
+    <video controls playsinline preload="metadata" data-m="2022/02/VID-20220223-WA0001.mp4#t=10" aria-label="Jump-Aholics classes in action"></video>
+  </div>
+</section>
+
+<section id="contact" class="deep">
+  <div class="wrap contact">
+    <div>
+      <h2>Contact us</h2>
+      <p class="lead">Questions about classes, gear or opening a studio? Send Ilse a message.</p>
+      <p class="big"><a href="tel:+27820655738">082 065 5738</a></p>
+      <p class="big"><a href="mailto:info@jumpaholics.co.za">info@jumpaholics.co.za</a></p>
+    </div>
+    <form id="form">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <div class="pair"><label>Email<input name="email" type="email" autocomplete="email"></label><label>Cellphone number<input name="cell" type="tel" autocomplete="tel"></label></div>
+      <label>Message<textarea name="msg" rows="4" required></textarea></label>
+      <div class="acts"><button class="btn" value="wa">Send on WhatsApp</button><button class="btn ghost" value="mail">Send by email</button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="memory" loading="lazy" data-m="2025/02/Zancha-Carrihill-De-Lange-Funeral-1024x576.png" alt="In loving memory of Zancha Carrihill De Lange" width="1024" height="576">
+    <img src="assets/logo.png" alt="SA Jump-Aholics" width="120" height="120" loading="lazy">
+    <p>Jump-Aholics SA, Boksburg, South Africa</p>
+  </div>
+</footer>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="#home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>Home</a>
+  <a href="#studios"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.500 7-11.500A7 7 0 0 0 5 9.500C5 14.500 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>Studios</a>
+  <a href="#online"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg>Online</a>
+  <a href="#shop"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.200 12H6.200zM9 8V6.500a3 3 0 0 1 6 0V8"/></svg>Shop</a>
+  <a href="#contact"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>Contact</a>
+</nav>
+
+<dialog id="product" aria-labelledby="pName"></dialog>
+<dialog id="cart" class="drawer" aria-labelledby="cName"></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
