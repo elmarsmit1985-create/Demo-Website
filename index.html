@@ -9,23 +9,26 @@
 <meta name="theme-color" content="#1b1c36">
 <link rel="icon" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<p class="demo"><b>Demo</b> Design preview for Jump-Aholics SA. Orders and enquiries open WhatsApp, and no payment is taken.</p>
 
 <header class="top">
   <a class="brand" href="#home"><img src="assets/icon-192.png" alt="" width="48" height="48"><span>Jump-Aholics SA</span></a>
   <nav class="links" aria-label="Main">
-    <a href="#about">About</a><a href="#studios">Studios</a><a href="#online">Jump Online</a><a href="#shop">Shop</a><a href="#open">Open a studio</a><a href="#kids">Kiddies</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#studios">Studios</a><a href="#online">Jump Online</a><a href="#shop">Shop</a><a href="#open">Open a studio</a><a href="#marathon">Marathon</a><a href="#kids">Kiddies</a><a href="#contact">Contact</a>
   </nav>
   <button class="cartbtn" type="button" data-cart><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.200zM9 8V6.500a3 3 0 0 1 6 0V8"/></svg><span>Cart</span><b id="count" hidden>0</b></button>
   <a class="btn small" href="#studios">Book a class</a>
+  <button class="menubtn" type="button" data-menu>Menu</button>
 </header>
 
 <main id="main">
-<section class="hero" id="home">
+<div class="page" id="home" data-title="Home">
+<p class="demo"><b>Demo</b> Design preview for Jump-Aholics SA. Orders and enquiries open WhatsApp, and no payment is taken.</p>
+<section class="hero">
   <div class="powder" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero-text">
@@ -40,7 +43,15 @@
   </div>
 </section>
 
-<section class="light" id="about">
+<section class="sec">
+  <div class="wrap action">
+    <h2><span class="nb">Jump-Aholics</span> in action</h2>
+    <video controls playsinline preload="metadata" data-m="2022/02/VID-20220223-WA0001.mp4#t=10" aria-label="Jump-Aholics classes in action"></video>
+  </div>
+</section>
+</div>
+
+<section class="page sec light" id="about" data-title="About">
   <div class="wrap about">
     <div class="photo"><img loading="lazy" data-m="2025/02/WhatsApp-Image-2025-02-06-at-14.21.23_2d083c15.jpg" alt="Ilse standing next to an upright rebounder" width="2773" height="4160"></div>
     <div>
@@ -66,10 +77,10 @@
   </div>
 </section>
 
-<section id="studios">
+<section class="page sec" id="studios" data-title="Studios">
   <div class="wrap">
-    <h2>Find your studio</h2>
-    <p class="lead">Every studio is run by its own certified Jump-Aholics trainer. Message them to book your first class.</p>
+    <h2>Find your studio and coach</h2>
+    <p class="lead">Every studio is run by its own certified Jump-Aholics trainer. Tap a coach to see where they are and book your first class.</p>
     <div class="find">
       <label class="search"><span>Search by area or name</span><input id="q" type="search" placeholder="Try Benoni or Pretoria" autocomplete="off"></label>
       <div class="chips" id="areas" role="group" aria-label="Filter by region"></div>
@@ -85,7 +96,7 @@
   </div>
 </section>
 
-<section id="online" class="deep">
+<section class="page sec deep" id="online" data-title="Jump Online">
   <div class="wrap online">
     <div>
       <h2><span class="nb">Jump-Aholics</span> SA is going online</h2>
@@ -97,7 +108,7 @@
   </div>
 </section>
 
-<section id="shop">
+<section class="page sec" id="shop" data-title="Shop">
   <div class="wrap">
     <h2>Jump shop</h2>
     <div class="chips" id="cats" role="group" aria-label="Filter products"></div>
@@ -106,7 +117,7 @@
   </div>
 </section>
 
-<section id="open" class="pink">
+<section class="page sec pink" id="open" data-title="Open a studio">
   <div class="wrap">
     <div class="open">
       <div>
@@ -129,7 +140,7 @@
   </div>
 </section>
 
-<section id="marathon">
+<section class="page sec" id="marathon" data-title="Weight loss marathon">
   <div class="wrap marathon">
     <div>
       <h2>10 Day Weight Loss Marathon</h2>
@@ -141,7 +152,7 @@
   </div>
 </section>
 
-<section id="kids" class="kids">
+<section class="page sec kids" id="kids" data-title="Kiddies">
   <div class="wrap kidsin">
     <img loading="lazy" data-m="2024/01/WhatsApp-Image-2024-01-24-at-10.25.52_45ce8ab0.jpg" alt="Jump-Aholics SA Kids banner with a kangaroo mascot" width="641" height="1600">
     <div>
@@ -156,14 +167,7 @@
   </div>
 </section>
 
-<section id="action">
-  <div class="wrap action">
-    <h2><span class="nb">Jump-Aholics</span> in action</h2>
-    <video controls playsinline preload="metadata" data-m="2022/02/VID-20220223-WA0001.mp4#t=10" aria-label="Jump-Aholics classes in action"></video>
-  </div>
-</section>
-
-<section id="contact" class="deep">
+<section class="page sec deep" id="contact" data-title="Contact">
   <div class="wrap contact">
     <div>
       <h2>Contact us</h2>
@@ -185,7 +189,7 @@
   <div class="wrap">
     <img class="memory" loading="lazy" data-m="2025/02/Zancha-Carrihill-De-Lange-Funeral-1024x576.png" alt="In loving memory of Zancha Carrihill De Lange" width="1024" height="576">
     <img src="assets/logo.png" alt="SA Jump-Aholics" width="120" height="120" loading="lazy">
-    <p>Jump-Aholics SA, Boksburg, South Africa</p>
+    <p>Jump-Aholics SA, Boksburg, South Africa. Demo design preview.</p>
   </div>
 </footer>
 
@@ -194,13 +198,14 @@
   <a href="#studios"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.500 7-11.500A7 7 0 0 0 5 9.500C5 14.500 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>Studios</a>
   <a href="#online"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg>Online</a>
   <a href="#shop"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.200 12H6.200zM9 8V6.500a3 3 0 0 1 6 0V8"/></svg>Shop</a>
-  <a href="#contact"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>Contact</a>
+  <button type="button" data-menu><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</button>
 </nav>
 
-<dialog id="product" aria-labelledby="pName"></dialog>
+<dialog id="pop" aria-labelledby="pName"></dialog>
+<dialog id="menu" class="drawer" aria-label="All pages"></dialog>
 <dialog id="cart" class="drawer" aria-labelledby="cName"></dialog>
 <div id="toast" role="status"></div>
-<script src="data.js"></script>
-<script src="app.js"></script>
+<script src="data.js?v=3"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
