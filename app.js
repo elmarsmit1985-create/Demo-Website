@@ -38,7 +38,7 @@ function drawStudios() {
   $('#found').textContent = hits.length ? `${hits.length} ${hits.length === 1 ? 'studio owner' : 'studio owners'}` : 'No studio matches that search. Try a nearby suburb, or message Ilse to ask about your area.';
   const short = !showAll && !q && area === 'All studios';
   $('#more').hidden = !short; $('#more').textContent = `Show all ${hits.length} studio owners`;
-  $('#studioList').innerHTML = (short ? hits.slice(0, 12) : hits).map(s => `<li><button class="coach" type="button" data-s="${STUDIOS.indexOf(s)}"><img loading="lazy" src="${MEDIA + s.img}" alt="" width="367" height="367"><b>${esc(s.name)}</b><span>${esc(s.place)}</span></button></li>`).join('');
+  $('#studioList').innerHTML = (short ? hits.slice(0, 12) : hits).map(s => `<li><button class="coach" type="button" data-s="${STUDIOS.indexOf(s)}"><img loading="lazy" src="${pic(s.img)}" alt="" width="367" height="367"><b>${esc(s.name)}</b><span>${esc(s.place)}</span></button></li>`).join('');
 }
 chips($('#areas'), ['All studios', 'East Rand', 'Johannesburg', 'Pretoria', 'Further afield'], n => { area = n; drawStudios(); });
 $('#q').oninput = drawStudios;
@@ -106,7 +106,7 @@ function showProduct(p, from) {
 }
 
 function showCoach(s, from) {
-  openPop(from, 'who', `<div class="pop-pic"><svg viewBox="0 0 600 600" aria-hidden="true"><circle class="frame side" cx="306" cy="311" r="286"/><circle class="frame side" cx="303" cy="306" r="286"/>${CORDS}<circle class="frame" cx="300" cy="300" r="286"/></svg><img src="${MEDIA + s.img}" alt="${esc(s.name)}"></div><div class="pop-body">
+  openPop(from, 'who', `<div class="pop-pic"><svg viewBox="0 0 600 600" aria-hidden="true"><circle class="frame side" cx="306" cy="311" r="286"/><circle class="frame side" cx="303" cy="306" r="286"/>${CORDS}<circle class="frame" cx="300" cy="300" r="286"/></svg><img src="${pic(s.img)}" alt="${esc(s.name)}"></div><div class="pop-body">
     <h2 id="pName">${esc(s.name)}</h2><p class="price">${esc(s.place)}</p>
     ${s.phones.map(([n, who]) => `${who ? `<h4>${who}</h4>` : ''}<div class="call"><a class="btn" target="_blank" rel="noopener" href="${wa(intl(n), `Hi ${who || s.name}, I would like to book a rebounding class.`)}">Book on WhatsApp</a><a class="btn ghost" href="tel:+${intl(n)}">${n}</a></div>`).join('')}
     <h4>Get directions</h4><div class="maps">${s.maps.map(([l, u]) => `<a target="_blank" rel="noopener" href="${esc(u)}">${l || esc(s.place)}</a>`).join('')}</div></div>`);

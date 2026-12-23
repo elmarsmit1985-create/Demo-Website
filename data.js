@@ -2,6 +2,9 @@
 // To host them with this site instead, copy the files and change this one line.
 const MEDIA = 'https://jumpaholics.co.za/wp-content/uploads/';
 
+// Pictures kept in this site's own assets folder are used as they are.
+const pic = path => path.startsWith('assets/') ? path : MEDIA + path;
+
 const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
 const ONLINE = ['10 Minutes Cardio with Ilse', '10 Minutes Tabata with Ilse', 'Rebounding Tabata with Ilse', 'Rebounding Cardio with Ilse', 'Rebounding Cardio with Ilse 2', 'Rebounding Cardio with Ilse 3', '15 Minutes Rebounding with Ilse', '15 Minutes Upper Body with Ilse'];
 
@@ -42,7 +45,7 @@ const STUDIOS = [
   { name: 'Sonja & Lelani', place: 'Northmead', area: ['East Rand'], phones: [['072 898 4989', 'Sonja'], ['061 365 3546', 'Lelani']], img: '2026/01/New-2-367x367.png', maps: [['', Q + '-26.1739895,28.3290072']] },
   { name: 'Helga', place: 'Silverlakes', area: ['Pretoria'], phones: [['082 828 8909']], img: '2023/03/WhatsApp-Image-2023-03-09-at-20.09.43-367x367.png', maps: [['', P + '136+Jaguar+Cres,+Silver+Stream+Estate,+0054/']] },
   { name: 'Lise', place: 'Boksburg', area: ['East Rand'], phones: [['072 622 2834']], img: '2025/10/Untitled-design-1-367x367.png', maps: [['', 'https://maps.app.goo.gl/Ku5Ac6Z41Pg9ob9X8']] },
-  { name: 'Mariska', place: 'Selcourt and Sundra', area: ['East Rand'], phones: [['084 866 9461']], img: '2023/02/WhatsApp-Image-2023-02-02-at-10.08.08-367x367.png', maps: [['Selcourt', P + '32+Ramona+Rd,+Selcourt,+Springs,+1567/'], ['Sundra', Q + '-26.1810443,28.5445442']] },
+  { name: 'Mariska', place: 'Springs, Selcourt and Nigel', area: ['East Rand'], phones: [['084 866 9461']], img: 'assets/mariska.jpg', maps: [['Springs', 'https://maps.app.goo.gl/zvwVjVLwJea5qEDz6'], ['Selcourt', P + '32+Ramona+Rd,+Selcourt,+Springs,+1567/']] },
   { name: 'Charne', place: 'Heidelberg', area: ['Further afield'], phones: [['076 448 9612']], img: '2024/11/Untitled-design-1-367x367.png', maps: [['', P + '58+Begeman+St,+Heidelberg,+1441/']] },
   { name: 'Geraldine', place: 'White River', area: ['Further afield'], phones: [['076 302 2086']], img: '2025/02/Untitled-design-3-367x367.png', maps: [['', P + '79+Burger+St,+White+River,+1240/']] },
   { name: 'Gemma', place: 'Bedfordview', area: ['Johannesburg'], phones: [['073 973 3728']], img: '2023/02/WhatsApp-Image-2023-02-02-at-10.35.01-367x367.png', maps: [['', P + '17+St+Davids+Rd,+Malvern+East,+Germiston,+1401/']] },
@@ -59,7 +62,6 @@ const STUDIOS = [
   { name: 'Nadine', place: 'Bartlett', area: ['East Rand'], phones: [['083 295 2684']], img: '2023/03/WhatsApp-Image-2023-03-06-at-13.46.05-367x367.png', maps: [['', P + '82+Ridge+Rd,+Bartlett,+Boksburg,+1459/']] },
   { name: 'Michelle', place: 'Boksburg West', area: ['East Rand'], phones: [['076 010 4333']], img: '2023/12/Mcihele-367x367.png', maps: [['', Q + '-26.1838135,28.2349664']] },
   { name: 'Nicole & Margaret', place: 'Witfield', area: ['East Rand'], phones: [['079 641 9131', 'Nicole'], ['083 309 0260', 'Margaret']], img: '2026/01/New-1-367x367.png', maps: [['', P + '3+Koen+St,+Witfield,+Boksburg,+1459/']] },
-  { name: 'Mariska', place: 'Springs', area: ['East Rand'], phones: [['084 866 9461']], img: '2023/02/WhatsApp-Image-2023-02-02-at-10.08.08-367x367.png', maps: [['', 'https://maps.app.goo.gl/zvwVjVLwJea5qEDz6']] },
   { name: 'Ashlee', place: 'Benoni AH', area: ['East Rand'], phones: [['060 942 5622']], img: '2026/09/2.png', maps: [['', 'https://maps.app.goo.gl/DmVgDTqHnph9jYJQ8']] },
   { name: 'Chantel', place: 'Harties', area: ['Further afield'], phones: [['082 449 8089']], img: '2026/12/2-367x367.png', maps: [['', 'https://maps.app.goo.gl/UNidwPxAjFVDUSB26']] },
 ];
